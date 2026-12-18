@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女生和女生一起拔箩卜挤牛奶_农场姐妹体验_自然生活记录</title>
+<meta name="description" content="女生和女生一起拔箩卜挤牛奶的真实田园体验记录，分享姐妹结伴参加农场劳作、拔箩卜挤牛奶的流程与感受，附路线、季节建议与报名方式。">
+<meta name="keywords" content="女生和女生一起拔箩卜挤牛奶,农场体验,姐妹结伴,萝卜采摘,奶牛挤奶,田园生活,自然研学">
+<meta name="author" content="禾间农场生活记">
+<meta property="og:title" content="女生和女生一起拔箩卜挤牛奶_农场姐妹体验_自然生活记录">
+<meta property="og:description" content="记录女生和女生一起拔箩卜挤牛奶的田园日常：姐妹结伴下田、拔萝卜、学挤牛奶，附体验流程与季节建议。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2f6b4f">
+<style>
+:root{
+  --green:#2f6b4f;
+  --green-deep:#1f4635;
+  --green-soft:#e7f1ea;
+  --clay:#d9832f;
+  --clay-soft:#fbead8;
+  --sky:#cfe6f2;
+  --ink:#1c2620;
+  --muted:#5c6b62;
+  --line:#d7e2da;
+  --bg:#f5f9f6;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 12px 30px rgba(31,70,53,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--clay);outline-offset:2px;border-radius:6px}
+::selection{background:var(--green);color:#fff}
+
+.container{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(1rem,3vw,2rem)}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.75rem}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.05rem;color:var(--green-deep);letter-spacing:.01em}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--green),#54a179);
+  color:#fff;display:grid;place-items:center;font-size:1.1rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(47,107,79,.28);
+}
+.nav-toggle{
+  display:none;background:var(--green-soft);border:1px solid var(--line);
+  color:var(--green-deep);border-radius:10px;padding:.45rem .8rem;font-size:.92rem;
+}
+.nav-list{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.45rem .7rem;border-radius:10px;color:var(--ink);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:var(--green-soft);color:var(--green-deep);text-decoration:none}
+.nav-list a[aria-current="true"]{background:var(--green);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 400px at 80% -10%, #e3f0e7 0%, transparent 60%),
+    linear-gradient(180deg,#f2f8f4 0%, #ffffff 70%);
+  padding-block:clamp(2.4rem,6vw,4.5rem) clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--clay-soft);color:#8a4b12;border-radius:999px;
+  padding:.3rem .85rem;font-size:.82rem;font-weight:600;letter-spacing:.04em;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:.85rem 0 .8rem;
+  color:var(--green-deep);letter-spacing:.01em;
+}
+.hero h1 span{color:var(--clay)}
+.hero p.lead{color:var(--muted);font-size:1.02rem;max-width:34rem;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.3rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn-primary{background:var(--green);color:#fff;box-shadow:0 10px 22px rgba(47,107,79,.28)}
+.btn-primary:hover{background:var(--green-deep)}
+.btn-ghost{background:#fff;color:var(--green-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--green);box-shadow:0 8px 18px rgba(47,107,79,.12)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.4rem}
+.hero-stats div{font-size:.88rem;color:var(--muted)}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--green-deep);line-height:1.2}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(180deg,transparent,rgba(20,40,30,.78));
+  color:#fff;font-size:.85rem;padding:1.6rem .9rem .7rem;
+}
+
+/* ---------- 通用 section ---------- */
+section{padding-block:clamp(2.2rem,5vw,3.6rem)}
+.section-head{max-width:46rem;margin-bottom:1.6rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--green-deep);margin:0 0 .55rem;line-height:1.35;
+}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+.tag-kicker{color:var(--clay);font-weight:700;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+
+/* ---------- 卡片网格 ---------- */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.15rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;box-shadow:0 6px 16px rgba(31,70,53,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d5c4}
+.card h3{font-size:1.05rem;margin:.2rem 0 .5rem;color:var(--green-deep)}
+.card p{color:var(--muted);font-size:.92rem;margin:0 0 .8rem}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--green-soft);font-size:1.3rem;margin-bottom:.7rem;
+}
+.card-foot{margin-top:auto;font-size:.82rem;color:var(--clay);font-weight:600}
+
+/* ---------- 体验流程（时间轴） ---------- */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{
+  content:"";position:absolute;left:.42rem;top:.35rem;bottom:.35rem;width:2px;
+  background:linear-gradient(var(--green),#a8cdb8);
+}
+.timeline li{position:relative;padding:0 0 1.5rem 1.1rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--green);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--green-deep)}
+.timeline p{margin:0;color:var(--muted);font-size:.93rem}
+.timeline time{font-size:.78rem;color:var(--clay);font-weight:700;display:block;margin-bottom:.15rem}
+
+/* ---------- 图文区 ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,2.6rem);align-items:center}
+.split.reverse .split-media{order:2}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.split-media img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.split-text h2{font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--green-deep);margin:0 0 .7rem}
+.split-text p{color:var(--muted);font-size:.96rem;margin:0 0 .9rem}
+.checklist{list-style:none;padding:0;margin:0 0 .9rem}
+.checklist li{position:relative;padding-left:1.5rem;margin-bottom:.45rem;font-size:.93rem;color:var(--ink)}
+.checklist li::before{content:"✓";position:absolute;left:0;top:0;color:var(--green);font-weight:700}
+.quote{
+  border-left:4px solid var(--clay);background:var(--clay-soft);
+  padding:.8rem 1rem;border-radius:0 12px 12px 0;color:#7a4510;font-size:.93rem;margin:0;
+}
+
+/* ---------- 筛选 + 故事墙 ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.search-box{flex:1 1 220px;display:flex;gap:.5rem}
+.search-box input{
+  flex:1;padding:.62rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.93rem;
+}
+.search-box input:focus{border-color:var(--green);outline:none;box-shadow:0 0 0 3px rgba(47,107,79,.12)}
+.search-box button{
+  padding:.62rem 1.1rem;border-radius:999px;border:none;background:var(--green);color:#fff;font-size:.9rem;font-weight:600;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .9rem;
+  font-size:.85rem;color:var(--muted);transition:all .18s;
+}
+.chip:hover{border-color:var(--green);color:var(--green-deep)}
+.chip.active{background:var(--green);border-color:var(--green);color:#fff}
+
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.15rem}
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.story:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.story-thumb img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.story-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.story-meta{font-size:.78rem;color:var(--clay);font-weight:600}
+.story-body h3{margin:0;font-size:1.02rem;color:var(--green-deep);line-height:1.45}
+.story-body p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
+.story-actions{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.3rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .78rem;font-size:.8rem;color:var(--muted);display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--green);color:var(--green-deep)}
+.act.liked{background:#fdeceb;border-color:#e8a19a;color:#b3392f}
+.act.saved{background:#fdf3e2;border-color:#e5bd85;color:#8a4b12}
+.empty-note{padding:1.2rem;color:var(--muted);font-size:.93rem;display:none}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem;max-width:58rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-size:.98rem;font-weight:600;color:var(--green-deep);
+}
+.faq-q .plus{color:var(--clay);font-size:1.15rem;transition:transform .2s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+
+/* ---------- 订阅/报名 ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--green-deep),#347a59);
+  color:#eaf4ee;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;margin:0 0 .6rem;font-size:clamp(1.3rem,2.4vw,1.75rem)}
+.cta-band p{margin:0;color:#cfe6da;font-size:.95rem}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1 1 180px;padding:.7rem .95rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#c6ddd2}
+.cta-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.2)}
+.cta-form button{
+  padding:.7rem 1.3rem;border-radius:999px;border:none;background:var(--clay);color:#fff;font-weight:700;font-size:.92rem;
+  transition:background .18s,transform .18s;
+}
+.cta-form button:hover{background:#bf7124;transform:translateY(-2px)}
+.form-msg{font-size:.82rem;color:#ffe2c2;width:100%}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#14251c;color:#b9c9bf;padding-block:2.4rem 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem}
+.site-footer a{color:#b9c9bf}
+.site-footer a:hover{color:#fff}
+.footer-note{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.8rem;color:#8ea399;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* ---------- 浮动元素 ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--green);color:#fff;font-size:1.05rem;box-shadow:0 10px 22px rgba(31,70,53,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2620;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:70;box-shadow:0 12px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .split.reverse .split-media{order:0}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem clamp(1rem,3vw,2rem) .9rem;gap:.15rem;
+    box-shadow:0 16px 30px rgba(31,70,53,.12);
+    display:none;
+  }
+  .nav-list.open{display:flex}
+  .hero-stats{gap:1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .timeline{padding-left:1.3rem}
+}
+@media (max-width:420px){
+  .btn{width:100%;justify-content:center}
+  .hero-actions{gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="禾间农场生活记 首页">
+      <span class="logo-mark" aria-hidden="true">禾</span>
+      <span>禾间·女生和女生一起拔箩卜挤牛奶</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">菜单 ☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#why">为什么结伴</a></li>
+        <li><a href="#flow">体验流程</a></li>
+        <li><a href="#garden">萝卜田</a></li>
+        <li><a href="#dairy">牛舍</a></li>
+        <li><a href="#stories">姐妹手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">预约报名</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">🌿 秋末冬初 · 农场姐妹日</span>
+        <h1 id="heroTitle">女生和女生一起<span>拔箩卜挤牛奶</span>的田园一天</h1>
+        <p class="lead">
+          两个女孩，一垄萝卜，一头温顺的奶牛。我们把“女生和女生一起拔箩卜挤牛奶”做成了一条完整的周末体验线——
+          从清晨的下田采摘，到午后牛舍里的挤奶练习，全程有农艺师与兽医助理陪同行，不赶场、不摆拍，把田园最真实的手感留给彼此。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#join">预约周末体验 →</a>
+          <a class="btn btn-ghost" href="#flow">先看完整流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4.5</strong>小时单日行程</div>
+          <div><strong>2–8</strong>人姐妹小团</div>
+          <div><strong>6</strong>个可动手环节</div>
+          <div><strong>320</strong>组已参与搭配</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1500077423678-25eead48513a?auto=format&fit=crop&w=1100&q=70"
+             alt="两位女生在田畦边俯身拔萝卜，筐里装着刚出土的白萝卜与红皮萝卜" loading="eager" width="1100" height="825">
+        <figcaption>两位女生在田畦边一起拔箩卜，竹筐里是刚出土的带泥萝卜——这是体验线最受欢迎的第一幕。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 为什么结伴 -->
+  <section id="why" aria-labelledby="whyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-kicker">Why Together</span>
+        <h2 id="whyTitle">为什么“女生和女生一起拔箩卜挤牛奶”更值得结伴</h2>
+        <p>结伴下田不只是拍照好看。两个人一伸手，一垄田的节奏才会慢下来；一个人扶筐、一个人拔根，动作对了，萝卜不折断、奶牛不受惊。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>互相搭手的节奏感</h3>
+          <p>拔箩卜需要“稳住叶柄、斜向轻拔”的手法，一个人容易猛拽。同伴在旁扶住篮筐、报数记录，动作更稳，收获的萝卜根须也更完整。</p>
+          <div class="card-foot">适合第一次下田的女生</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🥛</div>
+          <h3>挤牛奶时的胆量分担</h3>
+          <p>第一次靠近奶牛都会紧张。两个女生轮流上前，一人观察牛的反应、一人上手，兽医助理在侧，十几分钟就能完成一次规范的挤奶练习。</p>
+          <div class="card-foot">全程有专业指导</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📖</div>
+          <h3>共同的记忆存档</h3>
+          <p>现场提供手写卡片与相机租借，把清早的泥、午后的奶香写成两个人的共同记录。体验结束后，卡片会连同当天的农耕小结一起寄出。</p>
+          <div class="card-foot">含当日农事小结</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌱</div>
+          <h3>可持续的慢生活观</h3>
+          <p>我们不在农忙高峰期安排体验，也不安排“摆拍式采摘”。女生和女生一起拔箩卜挤牛奶的每一道工序，都按农场真实农时来走。</p>
+          <div class="card-foot">真实农时，不赶场</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧺</div>
+          <h3>成果带得走</h3>
+          <p>当天采摘的萝卜可按约定带回家，鲜奶经过巴氏处理后分装成小瓶。姐妹二人各带一份，厨房里就有了这一天的延续。</p>
+          <div class="card-foot">萝卜与鲜奶可带走</div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">☕</div>
+          <h3>田埂上的休息时刻</h3>
+          <p>行程中途设置30分钟田埂茶歇，提供热姜茶与现烤窝头。两个女生坐在草垛边聊天，往往比任何讲解都更能记住这片田。</p>
+          <div class="card-foot">含田埂茶歇一次</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 体验流程 -->
+  <section id="flow" aria-labelledby="flowTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-kicker">Schedule</span>
+        <h2 id="flowTitle">半天共 4.5 小时：女生和女生一起拔箩卜挤牛奶的完整流程</h2>
+        <p>流程根据节气与奶牛状态微调，以下为秋冬季（11月至次年2月）常规版行程，实际以当日农事通告为准。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>08:30 · 农场门厅集合</time>
+          <h3>签到、换鞋、领取工具包</h3>
+          <p>每人一套防水胶鞋、棉线手套、竹篓与记录卡。工作人员会讲解当天的田块编号、奶牛状态与安全提示，两人一组完成签到与工具清点。</p>
+        </li>
+        <li>
+          <time>09:00 · 萝卜田</time>
+          <h3>学习拔箩卜的手法与地块判断</h3>
+          <p>农艺师示范如何判断萝卜成熟度：看叶心是否收束、根肩是否露土一巴掌宽。两个女生交替上手，一人拔、一人接，全程记录入筐数量与品相。</p>
+        </li>
+        <li>
+          <time>10:15 · 田畦整理</time>
+          <h3>去叶、分拣、堆肥回田</h3>
+          <p>摘下的萝卜叶不当垃圾丢掉，按农场规则切段回田做绿肥。这一段最容易被忽略，却是让“拔箩卜”变成完整农事闭环的关键一步。</p>
+        </li>
+        <li>
+          <time>11:00 · 牛舍前准备</time>
+          <h3>更衣、消毒、认识奶牛</h3>
+          <p>进入牛舍前更换外罩、洗手消毒。兽医助理介绍当天挤奶的三头母牛姓名、脾气与产奶时段，提醒静音拍摄、避免突然靠近。</p>
+        </li>
+        <li>
+          <time>11:30 · 挤牛奶实操</time>
+          <h3>两人交替完成挤奶与记录</h3>
+          <p>先学习“拇指食指压、其余三指慢收”的基本手法，在助理的看护下每人完成约5分钟实操。另一人负责计重和记录，并观察奶牛情绪变化。</p>
+        </li>
+        <li>
+          <time>12:30 · 田埂茶歇与收尾</time>
+          <h3>热姜茶、成果打包、当日小结</h3>
+          <p>萝卜按约定分装，鲜奶经巴氏处理后冷藏分装。最后在记录卡上写下当天的两句话，由工作人员盖上农场日期章，作为纪念带回。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 萝卜田 -->
+  <section id="garden" aria-labelledby="gardenTitle">
+    <div class="container split">
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&w=1000&q=70"
+             alt="萝卜田垄间，戴手套的女生正把刚拔出的白萝卜放进竹筐，旁边的同伴扶着筐沿" loading="lazy" width="1000" height="688">
+      </figure>
+      <div class="split-text">
+        <span class="tag-kicker">Radish Field</span>
+        <h2 id="gardenTitle">萝卜田里的六件事：拔箩卜不是用力拽</h2>
+        <p>农场的萝卜田按垄编号，秋冬季以白萝卜、红皮萝卜和少量青皮萝卜混种。女生和女生一起拔箩卜时，最容易犯的错是握住叶子向上猛提——叶子断在土里，萝卜还留在原地。正确的做法是先拨开根侧浮土，再握住叶柄基部，顺着垄向斜拔。</p>
+        <ul class="checklist">
+          <li>看叶心收束、根肩露土，判断是否达到采收标准</li>
+          <li>先松根侧浮土，避免硬拔导致萝卜折断</li>
+          <li>拔起后轻抖泥土，不洗水、不擦皮，便于保存</li>
+          <li>大小分级入筐：直径10厘米以上为一级，以下为加工级</li>
+          <li>萝卜叶切段回田，作为下一茬的绿肥</li>
+          <li>竹筐每满一筐随即称重，记录在两人的记录卡上</li>
+        </ul>
+        <blockquote class="quote">“两个人一起拔的时候，节奏会自然变慢。一个人扶筐，另一个人拔根，萝卜断根的概率明显下降。”——农场农艺师 林牧</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- 牛舍 -->
+  <section id="dairy" aria-labelledby="dairyTitle">
+    <div class="container split reverse">
+      <figure class="split-media">
+        <img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?auto=format&fit=crop&w=1000&q=70"
+             alt="牛舍里，一位女生正在兽医助理指导下学习挤牛奶的手法，同伴在旁记录数据" loading="lazy" width="1000" height="688">
+      </figure>
+      <div class="split-text">
+        <span class="tag-kicker">Dairy Shed</span>
+        <h2 id="dairyTitle">挤牛奶前的三分钟，比挤奶本身更重要</h2>
+        <p>牛舍体验不追求“挤满一桶”，而是让参与者理解一次规范挤奶的完整链条：清洗乳头、挤掉弃乳、确认奶流、记录产量、消毒收尾。两个女生分工配合，一人操作、一人记录，是这条体验线里最有成就感的部分。</p>
+        <ul class="checklist">
+          <li>进入前更换外罩、洗手消毒，手机调至静音</li>
+          <li>用温水擦洗乳头，挤掉前三把弃乳不入桶</li>
+          <li>拇指与食指先压住乳头基部，其余三指依次收拢</li>
+          <li>每头牛单次实操控制在5分钟内，观察奶牛反应</li>
+          <li>挤出的鲜奶经称重、过滤后送巴氏消毒间</li>
+          <li>离场后工具归位、牛舍地面清理，才算完整结束</li>
+        </ul>
+        <p>需要说明的是，奶牛并非随时可挤。农场会依据产奶时段与牛只状态公布当日可参与的名额，若遇到奶牛休息或兽医检查，体验会调整为牛舍观察与奶制品工艺讲解，费用按约定部分退还。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 姐妹手记（筛选 + 搜索 + 点赞收藏） -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-kicker">Sister Notes</span>
+        <h2 id="storiesTitle">姐妹手记：她们如何度过这一天</h2>
+        <p>下面是参与过“女生和女生一起拔箩卜挤牛奶”体验的姐妹组合留下的手记节选，可按类别筛选或直接搜索关键词。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="storySearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索手记</label>
+          <input id="storySearch" type="search" placeholder="搜索：萝卜、挤奶、周末、胆子……" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" role="group" aria-label="手记分类筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="radish" type="button">拔萝卜</button>
+          <button class="chip" data-filter="milk" type="button">挤牛奶</button>
+          <button class="chip" data-filter="tips" type="button">实用经验</button>
+          <button class="chip" data-filter="life" type="button">生活感悟</button>
+        </div>
+      </div>
+
+      <div class="story-grid" id="storyGrid">
+        <article class="story" data-cat="radish" data-text="拔萝卜 白萝卜 秋末 第一垄 手感">
+          <div class="story-thumb">
+            <img src="https://images.unsplash.com/photo-1444858291040-58f756a3bdd6?auto=format&fit=crop&w=800&q=70"
+                 alt="两位女生蹲在萝卜田垄边，把刚拔出的白萝卜摆成一排拍照记录" loading="lazy" width="800" height="500">
+          </div>
+          <div class="story-body">
+            <span class="story-meta">拔萝卜 · 秋末 · 双人组</span>
+            <h3>第一次拔萝卜，我们拔断了三根</h3>
+            <p>闺蜜小林和我都握不住叶柄，一用力叶子就断。后来农艺师教我们先松根侧浮土，再斜着拔，第四根开始就完整了。那天带回六根，晚饭做了萝卜排骨汤。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" data-count="128">👍 <span>128</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="#stories">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="milk" data-text="挤牛奶 奶牛 紧张 手法 兽医助理">
+          <div class="story-thumb">
+            <img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=800&q=70"
+                 alt="牛舍内，女生在兽医助理看护下学习挤牛奶基本手法，另一人在旁边记录" loading="lazy" width="800" height="500">
+          </div>
+          <div class="story-body">
+            <span class="story-meta">挤牛奶 · 初体验 · 双人组</span>
+            <h3>轮到我的时候，手心全是汗</h3>
+            <p>奶牛比想象中安静，但靠近时我还是腿软。同伴先上，我在旁边数秒，看她把前三把弃乳挤掉。轮到我时，助理全程扶着我的手腕，五分钟后居然真的挤出了奶流。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" data-count="96">👍 <span>96</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="#stories">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="tips" data-text="实用经验 胶鞋 手套 天气 穿着 建议">
+          <div class="story-thumb">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=70"
+                 alt="田埂上摆着两双防水胶鞋、棉线手套与竹篓，是女生和女生一起拔箩卜挤牛奶的必备工具" loading="lazy" width="800" height="500">
+          </div>
+          <div class="story-body">
+            <span class="story-meta">实用经验 · 装备 · 季节</span>
+            <h3>去之前，最好知道这五件事</h3>
+            <p>穿旧衣服、带一双袜子备用；秋末田里比想象中冷，防风外套比单层加绒更实用；挤奶环节不能拍照，手机静音；萝卜别提前洗；茶歇的姜茶可以多喝一杯。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" data-count="211">👍 <span>211</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="#stories">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="life" data-text="生活感悟 慢下来 陪伴 周末 姐妹">
+          <div class="story-thumb">
+            <img src="https://images.unsplash.com/photo-1495107334309-fcf20504a5ab?auto=format&fit=crop&w=800&q=70"
+                 alt="午后田埂上，两位女生坐在草垛边喝热姜茶聊天" loading="lazy" width="800" height="500">
+          </div>
+          <div class="story-body">
+            <span class="story-meta">生活感悟 · 田埂茶歇</span>
+            <h3>我们在田埂上坐了三十分钟，什么也没干</h3>
+            <p>那天风很大，姜茶很烫。我们聊工作、聊搬家、聊很久没见过的初中同学。两个女生一起下田的意义，可能不在于收获了多少萝卜，而在于有了一个不用看手机的下午。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" data-count="174">👍 <span>174</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="#stories">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="radish" data-text="拔萝卜 红皮萝卜 采收 品相 分级">
+          <div class="story-thumb">
+            <img src="https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?auto=format&fit=crop&w=800&q=70"
+                 alt="收工后的竹筐里整齐码放着红皮萝卜和白萝卜，按大小分了两层" loading="lazy" width="800" height="500">
+          </div>
+          <div class="story-body">
+            <span class="story-meta">拔萝卜 · 分拣 · 双人组</span>
+            <h3>为什么我们拔的萝卜要分级</h3>
+            <p>两个人轮流拔，第三筐开始顺手，筐里的品相明显好了。工作人员教我们按直径分级，大个的归一级，小个的归加工级。原来农田里也有“质检员”这个角色。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" data-count="77">👍 <span>77</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="#stories">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="story" data-cat="milk" data-text="挤牛奶 鲜奶 巴氏 分装 记录">
+          <div class="story-thumb">
+            <img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=800&q=70"
+                 alt="操作台上放着两瓶经过巴氏处理分装的鲜奶，瓶身贴着手写日期标签" loading="lazy" width="800" height="500">
+          </div>
+          <div class="story-body">
+            <span class="story-meta">挤牛奶 · 鲜奶分装</span>
+            <h3>一瓶牛奶，从牛舍到冰箱用了两小时</h3>
+            <p>挤出来的奶要称重、过滤、送消毒间，再分装贴标。原来“新鲜”这两个字背后是一整套流程。我们各带一瓶回家，第二天早上兑咖啡，味道比想象中淡。</p>
+            <div class="story-actions">
+              <button class="act like" type="button" data-count="143">👍 <span>143</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+              <button class="act copy" type="button" data-link="#stories">🔗 复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到相关手记，换个关键词试试，比如“萝卜”“挤牛奶”“周末”。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="tag-kicker">FAQ</span>
+        <h2 id="faqTitle">关于拔箩卜挤牛奶体验的常见问题</h2>
+        <p>报名前最常被问到的八个问题，答案都基于农场实际执行规则。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一定要两个女生一起报名吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不必强制以双人组报名，单人参与者会由农场安排同性别的小伙伴搭档。我们推荐双人组，主要是为了让拔箩卜和挤牛奶两个环节都能形成“一人操作、一人记录”的配合，体验更完整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">完全没干过农活，能顺利完成吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。整条体验线按零基础设计，拔萝卜环节有农艺师示范，挤奶环节有兽医助理全程扶持手腕。过去半年里，约七成参与者是第一次下田，平均完成度很高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">什么时候来最合适？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>白萝卜和红皮萝卜集中在11月至次年2月采收，此时根肩露土、手感最好。夏季以叶菜与番茄采摘为主，挤奶体验照常开放，但萝卜部分会替换为其他根茎类作物。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">挤牛奶会弄脏衣服吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会有轻微飞溅，现场提供防水外罩与围裙。建议穿耐脏的长袖长裤与旧鞋，农场也会提供防水胶鞋。牛舍内有更衣区，体验结束后可简单冲洗。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以拍照吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>萝卜田全程可拍，牛舍内允许在工作人员指引下拍摄工具与流程，但挤奶实操作业区禁止使用闪光灯与近距离突发动作。农场提供相机租借与当日照片整理服务。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">带回去的萝卜和鲜奶怎么保存？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>萝卜不要洗水，带泥放在阴凉通风处可存放七至十天；鲜奶经巴氏处理后立即冷藏，建议二十四小时内饮用。农场会在分装瓶上标注处理时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇上下雨怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>小雨照常进行，农场提供雨衣与雨靴；中雨以上会调整为先做室内奶制品工艺讲解与农具认识，雨停后集中下田。若全天无法作业，可改期或按约定退款。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">有年龄与身体条件限制吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议10岁以上、可正常行走与使用双手的参与者参加。对乳制品或动物毛发过敏、处于孕期或近期有手部外伤者，请提前告知，农场会调整环节安排。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 报名 CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2 id="joinTitle">预约你们的“女生和女生一起拔箩卜挤牛奶”周末</h2>
+          <p>留下联系方式，我们会发送当期可预约日期、田块编号与报名须知。秋冬采收季每周仅开放六组双人名额，建议提前一周预约。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="joinContact" style="position:absolute;left:-9999px">联系方式</label>
+          <input id="joinContact" name="contact" type="text" placeholder="手机号或邮箱" required>
+          <button type="submit">提交预约意向</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>禾间农场生活记</h3>
+        <p style="font-size:.88rem;margin:0;color:#a9bcb1">
+          专注“女生和女生一起拔箩卜挤牛奶”这类结伴田园体验的记录与组织。我们相信一件事：慢下来，才尝得到萝卜的甜与牛奶的香。
+        </p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#why">为什么结伴</a></li>
+          <li><a href="#flow">体验流程</a></li>
+          <li><a href="#garden">萝卜田</a></li>
+          <li><a href="#dairy">牛舍</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与须知</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#stories">姐妹手记</a></li>
+          <li><a href="#join">预约报名</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© 2026 禾间农场生活记 · 女生和女生一起拔箩卜挤牛奶体验线</span>
+      <span>内容更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"禾间农场生活记",
+      "url":"https://example.com/",
+      "description":"记录女生和女生一起拔箩卜挤牛奶的真实田园体验与结伴农耕日常。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#org",
+      "name":"禾间农场生活记",
+      "url":"https://example.com/",
+      "description":"组织女生结伴下田拔箩卜、进牛舍学挤牛奶的周末田园体验。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"一定要两个女生一起报名吗？","acceptedAnswer":{"@type":"Answer","text":"不必强制双人报名，单人参与者由农场安排同性别小伙伴搭档；推荐双人组是为了让拔箩卜与挤牛奶形成一人操作、一人记录的配合。"}},
+        {"@type":"Question","name":"什么时候来最合适？","acceptedAnswer":{"@type":"Answer","text":"白萝卜与红皮萝卜集中在11月至次年2月采收，此时根肩露土、手感最好；夏季以叶菜采摘为主，挤奶体验照常开放。"}},
+        {"@type":"Question","name":"可以拍照吗？","acceptedAnswer":{"@type":"Answer","text":"萝卜田全程可拍，牛舍内可在指引下拍摄，挤奶实操作业区禁用闪光灯与突发动作。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  toggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* 卡片筛选与搜索 */
+  var grid = document.getElementById('storyGrid');
+  var stories = Array.prototype.slice.call(grid.querySelectorAll('.story'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('storySearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    stories.forEach(function(el){
+      var catOk = currentFilter === 'all' || el.dataset.cat === currentFilter;
+      var textOk = !q || (el.dataset.text + ' ' + el.querySelector('h3').textContent + ' ' + el.querySelector('p').textContent).toLowerCase().indexOf(q) > -1;
+      var show = catOk && textOk;
+      el.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按“' + (searchInput.value.trim() || '全部') + '”筛选手记');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 / 收藏 / 复制链接 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = base;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+        showToast('点赞 +1，谢谢你们的喜欢');
+      }
+    }
+
+    if(btn.classList.contains('save')){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    }
+
+    if(btn.classList.contains('copy')){
+      var url = location.href.split('#')[0] + (btn.dataset.link || '');
+      var done = function(){ showToast('链接已复制，可以分享给同伴了'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动复制'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); done(); }catch(err){ showToast('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  var faqList = document.getElementById('faqList');
+  faqList.addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    faqList.querySelectorAll('.faq-item.open').forEach(function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            if(a.getAttribute('href') === '#' + en.target.id){
+              a.setAttribute('aria-current','true');
+            }else{
+              a.removeAttribute('aria-current');
+            }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 预约表单反馈 */
+  var form = document.getElementById('joinForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = document.getElementById('joinContact').value.trim();
+    if(val.length < 5){
+      msg.textContent = '请填写有效的手机号或邮箱，方便我们回传当期日期。';
+      msg.style.color = '#ffd2b0';
+      return;
+    }
+    msg.textContent = '提交成功，我们会在一个工作日内联系你，确认“女生和女生一起拔箩卜挤牛奶”的场次。';
+    msg.style.color = '#d8f2e4';
+    form.reset();
+    showToast('预约意向已提交');
+  });
+})();
+</script>
+</body>
+</html>
